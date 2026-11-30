@@ -3,7 +3,7 @@
     {
       "id": "arabica-parchment",
       "name": "Arabica Parchment",
-      "price": "₹ 21750 - 22500"
+      "price": "₹ 21800 - 22250"
     },
     {
       "id": "arabica-cherry",
@@ -13,7 +13,7 @@
     {
       "id": "robusta-parchment",
       "name": "Robusta Parchment",
-      "price": "₹ 16500 - 17000"
+      "price": "₹ 16000 - 16700"
     },
     {
       "id": "robusta-cherry",
@@ -21,7 +21,7 @@
       "price": "₹ 9250 - 10000"
     }
   ],
-  "lastUpdated": "20.11.2026",
+  "lastUpdated": "27.11.2026",
   "source": "Coffee Board of India",
-  "fetchedAt": "2026-11-30T04:47:04.599Z"
+  "fetchedAt": "2026-11-30T17:35:15.683Z"
 }
